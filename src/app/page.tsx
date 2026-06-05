@@ -457,6 +457,46 @@ export default function Home() {
                                 </h2>
                                 <CareerTimeline isMobile={true} />
                             </div>
+
+                            <motion.div
+                                className="mt-4 md:hidden!"
+                                {...scrollReveal}
+                            >
+                                <Link
+                                    href="https://drive.google.com/file/d/1soGWrNKg-5CkGL-Y1shxUM1t3blSXnF6/view?usp=drive_link"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    style={{
+                                        display: "inline-flex",
+                                        alignItems: "center",
+                                        gap: 10,
+                                        padding: 6,
+                                        paddingRight: 16,
+                                        borderRadius: 999,
+                                        backgroundColor: "var(--theme-cta-bg)",
+                                        textDecoration: "none",
+                                    }}
+                                >
+                                    <Image
+                                        src="/images/profile.png"
+                                        alt="Jay Vasani"
+                                        width={36}
+                                        height={36}
+                                        className="rounded-full object-cover"
+                                        style={{ width: 36, height: 36 }}
+                                    />
+                                    <span
+                                        style={{
+                                            color: "var(--theme-cta-text)",
+                                            fontSize: 14,
+                                            fontWeight: 600,
+                                            lineHeight: "normal",
+                                        }}
+                                    >
+                                        View my resume
+                                    </span>
+                                </Link>
+                            </motion.div>
                         </motion.div>
 
                         {/* EXP Card */}
