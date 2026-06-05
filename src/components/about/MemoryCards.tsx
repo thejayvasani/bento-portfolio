@@ -6,21 +6,21 @@ import Image from "next/image";
 
 const cards = [
   {
-    image: "/images/memory/sky.jpg",
+    image: "/images/memory/sky.webp",
     color: "#FB2C36",
     rotate: -20.93,
     x: -220,
     y: 20,
   },
   {
-    image: "/images/memory/poster.jpg",
+    image: "/images/memory/poster.webp",
     color: "#00C950",
     rotate: 14.83,
     x: 220,
     y: 20,
   },
   {
-    image: "/images/memory/dog.jpg",
+    image: "/images/memory/dog.webp",
     color: "#F0B100",
     rotate: -5.52,
     x: 0,
