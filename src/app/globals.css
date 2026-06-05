@@ -1,0 +1,241 @@
+@import "tailwindcss";
+
+/* ── Custom Breakpoints ──────────────────────────────────────── */
+@theme {
+  --breakpoint-lg: 64.0625rem; /* 1025px */
+}
+@custom-variant desktop (@media (min-width: 64.0625rem));
+
+/* ── Design Tokens ────────────────────────────────────────────── */
+@theme {
+  --font-sans: var(--font-geist-sans), "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-bg-primary: #0D0E11;
+  --color-bg-card: #15161A;
+  --color-bg-card-dark: #101526;
+  --color-bg-coaching: #1C3A27;
+  --color-bg-deep: #07080A;
+  --color-bg-footer: #141518;
+  --color-text-muted: #90939E;
+  --color-text-dim: #D1D5DC;
+  --color-green-500: #00C950;
+  --color-green-coaching: #4CAF50;
+  --color-green-tag: #A5D6A7;
+  --color-green-tag-txt: #1C3A27;
+  --color-blue-500: #2B7FFF;
+  --color-blue-950: #162456;
+  --color-blue-badge: #AEC2FE;
+  --color-grey-700: #364153;
+  --color-grey-muted: #3A3B42;
+  --color-grey-bullet: #90939E;
+  --color-toggle-bg: #2A2C34;
+  --color-badge-bg: #3C4043;
+
+  --radius-card: 32px;
+  --radius-btn: 999px;
+  --radius-inner: 20px;
+  --radius-bullet: 12px;
+}
+
+/* ── Theme Variables ──────────────────────────────────────────── */
+:root {
+  --theme-bg: #0D0E11;
+  --theme-bg-card: #15161A;
+  --theme-bg-card-alt: #101526;
+  --theme-bg-deep: #000000;
+  --theme-bg-footer: #141518;
+  --theme-bg-toggle: #2A2C34;
+  --theme-text: #FFFFFF;
+  --theme-text-muted: #90939E;
+  --theme-text-dim: #D1D5DC;
+  --theme-border: #364153;
+  --theme-badge-bg: #3C4043;
+  --theme-tag-bg: #0D0E11;
+  --theme-pill-bg: #07080A;
+  --theme-bullet-grid-bg: #000000;
+  --theme-bullet-grid-text: #FFFFFF;
+  --theme-ebook-buy-bg: #D9D9D9;
+  --theme-ebook-buy-text: #000000;
+  --theme-connector: #3A3B42;
+  --theme-scrollbar: #2A2C34;
+  --theme-scrollbar-hover: #3A3B42;
+  --theme-card-shadow: rgba(0, 0, 0, 0.4);
+  --theme-cta-bg: #FFFFFF;
+  --theme-cta-text: #000000;
+  --theme-toast-bg: #FFFFFF;
+  --theme-toast-text: #000000;
+  --theme-toast-border: rgba(255, 255, 255, 0.1);
+  --theme-icon-filter: none;
+  --theme-icon-filter-white: none;
+  --theme-close-bg: #FFFFFF;
+  --theme-close-hover-bg: #F3F4F6;
+  --theme-close-icon-filter: none;
+  --theme-ebook-tag-text: #E5E7EB;
+  --theme-flight-border: #FFFFFF;
+  --theme-skill-tag-text: #FFFFFF;
+  --theme-nav-bg: rgba(21, 22, 26, 0.92);
+  --theme-nav-border: rgba(255, 255, 255, 0.08);
+  --theme-nav-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --theme-nav-active-bg: #FFFFFF;
+  --theme-nav-active-text: #000000;
+  --theme-nav-active-icon-filter: none;
+  --theme-nav-inactive-icon-filter: none;
+  --theme-exp-tag-text: #BEDBFF;
+  --theme-exp-tag-bg: #1447E6;
+
+
+  --coaching-card-bg: #1C3A27;
+  --coaching-tag-bg: #A5D6A7;
+  --coaching-tag-text: #1C3A27;
+  --coaching-title-color: #FFFFFF;
+  --coaching-subtitle-color: #E8F5E9;
+  --coaching-subtitle-opacity: 0.9;
+  --coaching-button-bg: #4CAF50;
+  --coaching-button-text: #FFFFFF;
+  --coaching-icon-filter: brightness(0) saturate(100%) invert(14%) sepia(26%) saturate(1814%) hue-rotate(97deg) brightness(93%) contrast(92%);
+  --coaching-icon-white-filter: brightness(0) invert(1);
+}
+
+[data-theme="light"] {
+  --theme-bg: #FBFAF9;
+  --theme-bg-card: #F5F3EE;
+  --theme-bg-card-alt: #F0EDE6;
+  --theme-bg-deep: #1A1A1A;
+  --theme-bg-footer: #E8E5DF;
+  --theme-bg-toggle: #D4D0C8;
+  --theme-text: #1A1A1A;
+  --theme-text-muted: #6B7280;
+  --theme-text-dim: #4B5563;
+  --theme-border: #D1CBC0;
+  --theme-badge-bg: #E8E5DF;
+  --theme-tag-bg: #ffffff;
+  --theme-pill-bg: #1A1A1A;
+  --theme-bullet-grid-bg: #F0EDE6;
+  --theme-bullet-grid-text: #1A1A1A;
+  --theme-ebook-buy-bg: #1A1A1A;
+  --theme-ebook-buy-text: #FFFFFF;
+  --theme-connector: #D1CBC0;
+  --theme-scrollbar: #D1CBC0;
+  --theme-scrollbar-hover: #B0A99F;
+  --theme-card-shadow: rgba(0, 0, 0, 0.08);
+  --theme-cta-bg: #1A1A1A;
+  --theme-cta-text: #FFFFFF;
+  --theme-toast-bg: #1A1A1A;
+  --theme-toast-text: #FFFFFF;
+  --theme-toast-border: rgba(0, 0, 0, 0.1);
+  --theme-icon-filter: brightness(0);
+  --theme-icon-filter-white: brightness(0) invert(1);
+  --theme-close-bg: #1A1A1A;
+  --theme-close-hover-bg: #2A2A2A;
+  --theme-close-icon-filter: brightness(0) invert(1);
+  --theme-ebook-tag-text: #E5E7EB;
+  --theme-flight-border: #1A1A1A;
+  --theme-skill-tag-text: #FFFFFF;
+  --theme-nav-bg: rgba(245, 243, 238, 0.92);
+  --theme-nav-border: rgba(0, 0, 0, 0.05);
+  --theme-nav-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --theme-nav-active-bg: #1A1A1A;
+  --theme-nav-active-text: #FFFFFF;
+  --theme-nav-active-icon-filter: brightness(0) invert(1);
+  --theme-nav-inactive-icon-filter: brightness(0);
+  --theme-exp-tag-text: #1447E6;
+  --theme-exp-tag-bg: #DBEAFE;
+
+  --coaching-card-bg: #E8F5E9;
+  --coaching-tag-bg: #A5D6A7;
+  --coaching-tag-text: #1C3A27;
+  --coaching-title-color: #1B5E20;
+  --coaching-subtitle-color: #1B5E20;
+  --coaching-subtitle-opacity: 0.8;
+  --coaching-button-bg: #6BBD6F;
+  --coaching-button-text: #FFFFFF;
+  --coaching-icon-filter: brightness(0) saturate(100%) invert(14%) sepia(26%) saturate(1814%) hue-rotate(97deg) brightness(93%) contrast(92%);
+  --coaching-icon-white-filter: brightness(0) invert(1);
+}
+
+/* ── Base ─────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  font-family: var(--font-geist-sans), "SF Pro Display", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.02em;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--theme-scrollbar);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-scrollbar-hover);
+}
+
+/* ── Theme Transitions ────────────────────────────────────────── */
+/* Scoped to only properties that actually change between themes.
+   Avoid transitioning everything (*) — it causes repaints on every element. */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.project-card,
+[class*="card"],
+[class*="Card"],
+[class*="bento"],
+[class*="tag"],
+[class*="badge"],
+button,
+a {
+  transition: background-color 0.3s ease, color 0.3s ease,
+    border-color 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+/* ── Utilities ────────────────────────────────────────────────── */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── Custom Cursor ────────────────────────────────────────────── */
+@media (min-width: 1025px) {
+
+  .custom-cursor-active,
+  .custom-cursor-active * {
+    cursor: none !important;
+  }
+}
