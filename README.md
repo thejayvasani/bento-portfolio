@@ -2,7 +2,7 @@
 
 > A bento grid-style personal portfolio designed to eliminate unnecessary scrolling and let the work speak at a glance. Built with Next.js, Framer Motion, and GSAP.
 
-**Live →** [Portfolio](https://jayvasani.vercel.app/) &nbsp;|&nbsp; **Designer →** [Jay Vasani](https://github.com/thejayvasani)
+**Live →** [Portfolio](https://jayvasani.vercel.app/) &nbsp;|&nbsp; **Designer →** [Jay Vasani](https://www.linkedin.com/in/thejayvasani/)
 
 ---
 
