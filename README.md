@@ -2,7 +2,7 @@
 
 > A bento grid-style personal portfolio designed to eliminate unnecessary scrolling and let the work speak at a glance. Built with Next.js, Framer Motion, and GSAP.
 
-**Live →** `your-live-url-here` &nbsp;|&nbsp; **Designer →** [Jay Vasani](https://github.com/thejayvasani)
+**Live →** [Portfolio](https://jayvasani.vercel.app/) &nbsp;|&nbsp; **Designer →** [Jay Vasani](https://github.com/thejayvasani)
 
 ---
 
@@ -189,7 +189,7 @@ Previously at GBJ Buzz, ByteUprise, FalconX, and Design Pickle.
 
 Specializes in product design, mobile UX, motion design, and brand/graphic design.
 
-→ [Portfolio](https://your-live-url-here) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/thejayvasani) &nbsp;·&nbsp; [Dribbble](https://dribbble.com/thejayvasani)
+→ [Portfolio](https://jayvasani.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/thejayvasani) &nbsp;·&nbsp; [Dribbble](https://dribbble.com/thejayvasani)
 
 ---
 
@@ -199,4 +199,4 @@ This project is personal and not open for reuse as a template. Feel free to expl
 
 ---
 
-*Designed & built by Jay Vasani · 2025*
+*Designed & built by Jay Vasani · 2026*
