@@ -31,7 +31,7 @@ function LogoWithTooltip() {
       onMouseLeave={() => setIsHovered(false)}
     >
       <Link
-        href="https://drive.google.com/file/d/1soGWrNKg-5CkGL-Y1shxUM1t3blSXnF6/view?usp=drive_link"
+        href="https://drive.google.com/file/d/1ChcayRlLHT94L0kqPFrEybWbr8YMxmGv/view?usp=sharing"
         target="_blank"
         rel="noopener noreferrer"
         className="block cursor-pointer"
